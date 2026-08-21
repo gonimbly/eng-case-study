@@ -1,0 +1,261 @@
+{
+  "accounts": [
+    {
+      "Id": "001Ho00000MWS01",
+      "Name": "Veridia",
+      "Industry": "Hospitality Software"
+    },
+    {
+      "Id": "001Ho00000OVJ02",
+      "Name": "Auralis",
+      "Industry": "Healthcare AI"
+    },
+    {
+      "Id": "001Ho00000TMC03",
+      "Name": "Fernbrook Health",
+      "Industry": "Healthcare"
+    },
+    {
+      "Id": "001Ho00000ESO04",
+      "Name": "Halden",
+      "Industry": "Public Safety Software"
+    },
+    {
+      "Id": "001Ho00000ITC05",
+      "Name": "Corvane",
+      "Industry": "Customer Communications"
+    },
+    {
+      "Id": "001Ho00000LCD06",
+      "Name": "Quillspace Software",
+      "Industry": "Productivity Software"
+    },
+    {
+      "Id": "001Ho00000AVT07",
+      "Name": "Tessellate",
+      "Industry": "Supply Chain Risk"
+    },
+    {
+      "Id": "001Ho00000BLC08",
+      "Name": "Ironvale Data Group",
+      "Industry": "Data Security"
+    },
+    {
+      "Id": "001Ho00000NRD09",
+      "Name": "Kestrel Logistics",
+      "Industry": "Logistics"
+    }
+  ],
+  "users": [
+    {
+      "Id": "005Ho00000FRN01",
+      "Name": "Matías Ferreira",
+      "Email": "matias.ferreira@gonimbly.com",
+      "Title": "Technical Architect",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000SLV02",
+      "Name": "Ines Rocha",
+      "Email": "ines.rocha@gonimbly.com",
+      "Title": "Solutions Consultant",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000SLV09",
+      "Name": "Ines Rocha",
+      "Email": "i.rocha.duarte@gonimbly.com",
+      "Title": "Technical Architect",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000BRN03",
+      "Name": "Nate Whitlock",
+      "Email": "nate.whitlock@gonimbly.com",
+      "Title": "Engagement Manager",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000RGH04",
+      "Name": "Devika Balasubramanian",
+      "Email": "devika.b@gonimbly.com",
+      "Title": "Technical Architect",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000OSE05",
+      "Name": "Kofi Mensah",
+      "Email": "kofi.mensah@gonimbly.com",
+      "Title": "Senior Engineer",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000MND06",
+      "Name": "Lucia Serrano",
+      "Email": "lucia.serrano@gonimbly.com",
+      "Title": "Solutions Consultant",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000CHN07",
+      "Name": "Simon Zhao",
+      "Email": "simon.zhao@gonimbly.com",
+      "Title": "Senior Engineer",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000KWL08",
+      "Name": "Marta Zielinska",
+      "Email": "marta.zielinska@gonimbly.com",
+      "Title": "Engineer",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000PRA10",
+      "Name": "Bruno Almeida",
+      "Email": "bruno.almeida@gonimbly.com",
+      "Title": "Engineer",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000GLD11",
+      "Name": "Miriam Adler",
+      "Email": "miriam.a@gonimbly.com",
+      "Title": "Engagement Manager",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000WBB12",
+      "Name": "Gareth Holloway",
+      "Email": "gareth.holloway@gonimbly.com",
+      "Title": "Technical Architect",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000TNK13",
+      "Name": "Haruka Nishimura",
+      "Email": "haruka.nishimura@gonimbly.com",
+      "Title": "Solutions Consultant",
+      "IsActive": true
+    },
+    {
+      "Id": "005Ho00000RMZ14",
+      "Name": "Tomas Iglesias",
+      "Email": "tomas.iglesias@gonimbly.com",
+      "Title": "Senior Engineer",
+      "IsActive": true
+    }
+  ],
+  "opportunities": [
+    {
+      "Id": "006Ho00000OPP01",
+      "Name": "Veridia — Hierarchy Phase 2",
+      "AccountId": "001Ho00000MWS01",
+      "StageName": "Proposal",
+      "Amount": 185000,
+      "CloseDate": "2026-09-10T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 480,
+      "Probability": 60,
+      "OwnerId": "005Ho00000BRN03"
+    },
+    {
+      "Id": "006Ho00000OPP02",
+      "Name": "Auralis — Reporting Expansion",
+      "AccountId": "001Ho00000OVJ02",
+      "StageName": "Negotiation",
+      "Amount": 96000,
+      "CloseDate": "2026-08-31T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 260,
+      "Probability": 80,
+      "OwnerId": "005Ho00000GLD11"
+    },
+    {
+      "Id": "006Ho00000OPP03",
+      "Name": "Halden — Phase 3 Scope",
+      "AccountId": "001Ho00000ESO04",
+      "StageName": "Negotiation",
+      "Amount": 240000,
+      "CloseDate": "2026-08-26T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": null,
+      "Probability": 85,
+      "OwnerId": "005Ho00000GLD11"
+    },
+    {
+      "Id": "006Ho00000OPP04",
+      "Name": "Corvane — CPQ Phase 2",
+      "AccountId": "001Ho00000ITC05",
+      "StageName": "Discovery",
+      "Amount": 310000,
+      "CloseDate": "2026-10-23T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 820,
+      "Probability": 25,
+      "OwnerId": "005Ho00000BRN03"
+    },
+    {
+      "Id": "006Ho00000OPP05",
+      "Name": "Corvane CPQ — Phase II",
+      "AccountId": "001Ho00000ITC05",
+      "StageName": "Discovery",
+      "Amount": 310000,
+      "CloseDate": "2026-10-23T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 820,
+      "Probability": 25,
+      "OwnerId": "005Ho00000BRN03"
+    },
+    {
+      "Id": "006Ho00000OPP06",
+      "Name": "Tessellate — Multi-Track Integration",
+      "AccountId": "001Ho00000AVT07",
+      "StageName": "Closed Lost",
+      "Amount": 210000,
+      "CloseDate": "2026-08-11T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 540,
+      "Probability": 0,
+      "OwnerId": "005Ho00000WBB12"
+    },
+    {
+      "Id": "006Ho00000OPP07",
+      "Name": "Fernbrook Health — Forecast Phase 2",
+      "AccountId": "001Ho00000TMC03",
+      "StageName": "Proposal",
+      "Amount": 140000,
+      "CloseDate": "2026-09-03T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 380,
+      "Probability": 55,
+      "OwnerId": "005Ho00000BRN03"
+    },
+    {
+      "Id": "006Ho00000OPP08",
+      "Name": "Kestrel — RevOps Foundation",
+      "AccountId": "001Ho00000NRD09",
+      "StageName": "Negotiation",
+      "Amount": 275000,
+      "CloseDate": "2026-08-28T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 700,
+      "Probability": 90,
+      "OwnerId": "005Ho00000GLD11"
+    },
+    {
+      "Id": "006Ho00000OPP09",
+      "Name": "Quillspace — Enablement Renewal",
+      "AccountId": "001Ho00000LCD06",
+      "StageName": "Closed Won",
+      "Amount": 62000,
+      "CloseDate": "2026-07-18T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 160,
+      "Probability": 100,
+      "OwnerId": "005Ho00000BRN03"
+    },
+    {
+      "Id": "006Ho00000OPP10",
+      "Name": "Ironvale — Signal Expansion",
+      "AccountId": "001Ho00000BLC08",
+      "StageName": "Proposal",
+      "Amount": 88000,
+      "CloseDate": "2026-07-25T00:00:00.000+0000",
+      "Estimated_Delivery_Hours__c": 210,
+      "Probability": 50,
+      "OwnerId": "005Ho00000GLD11"
+    }
+  ]
+}

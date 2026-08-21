@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: gn-case-study-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: CHAOS_ENABLED
+        value: "true"
+      - key: RATE_LIMIT_PROBABILITY
+        value: "0.125"
+      - key: TIME_ENTRIES_ERROR_RATE
+        value: "0.30"
+      # Set per-candidate tokens here, comma separated, to gate access.
+      # - key: CANDIDATE_TOKENS
+      #   value: "cand-alice-7f2a,cand-bob-93kd"

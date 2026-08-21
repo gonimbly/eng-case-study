@@ -1,0 +1,2587 @@
+{
+  "users": [
+    {
+      "id": "u_10024",
+      "full_name": "M. Ferreira",
+      "email_address": "matias.ferreira@gonimbly.com",
+      "job_title": "Technical Architect",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10031",
+      "full_name": "Inés Rocha",
+      "email_address": "ines.rocha@gonimbly.com",
+      "job_title": "Solutions Consultant",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10077",
+      "full_name": "Ines Rocha Duarte",
+      "email_address": "i.rocha.duarte@gonimbly.com",
+      "job_title": "Technical Architect",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10008",
+      "full_name": "Nathaniel Whitlock",
+      "email_address": "nate.whitlock@gonimbly.com",
+      "job_title": "Engagement Manager",
+      "billable": false,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10012",
+      "full_name": "Devika Balasubramanian",
+      "email_address": "devika.b@gonimbly.com",
+      "job_title": "Technical Architect",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10019",
+      "full_name": "Kofi Mensah",
+      "email_address": "kofi.mensah@gonimbly.com",
+      "job_title": "Senior Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10041",
+      "full_name": "Lucía Serrano",
+      "email_address": "lucia.serrano@gonimbly.com",
+      "job_title": "Solutions Consultant",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10005",
+      "full_name": "Simon Zhao",
+      "email_address": "simon.zhao@gonimbly.com",
+      "job_title": "Senior Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10052",
+      "full_name": "Marta Zielinska-Ortiz",
+      "email_address": "marta.zielinska@gonimbly.com",
+      "job_title": "Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10063",
+      "full_name": "Bruno Almeida",
+      "email_address": "bruno.almeida@gonimbly.com",
+      "job_title": "Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10070",
+      "full_name": "Miriam Adler",
+      "email_address": "miriam.a@gonimbly.com",
+      "job_title": "Engagement Manager",
+      "billable": false,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10015",
+      "full_name": "Gareth Holloway",
+      "email_address": "gareth.holloway@gonimbly.com",
+      "job_title": "Technical Architect",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10028",
+      "full_name": "Haruka Nishimura",
+      "email_address": "haruka.nishimura@gonimbly.com",
+      "job_title": "Solutions Consultant",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10036",
+      "full_name": "Tomás Iglesias",
+      "email_address": "tomas.iglesias@gonimbly.com",
+      "job_title": "Senior Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": true
+    },
+    {
+      "id": "u_10099",
+      "full_name": "Desmond Kerrigan",
+      "email_address": "desmond.kerrigan@gonimbly.com",
+      "job_title": "Engineer",
+      "billable": true,
+      "weekly_capacity_hours": 40,
+      "active": false
+    }
+  ],
+  "projects": [
+    {
+      "id": "p_5001",
+      "title": "Veridia — Account Hierarchy Redesign",
+      "client_name": "Veridia",
+      "status": "Active",
+      "start_date": "2026-07-06",
+      "due_date": "2026-09-27",
+      "budgeted_hours": 620,
+      "lead_user_id": "u_10008"
+    },
+    {
+      "id": "p_5002",
+      "title": "Auralis — Ledger Reporting Bridge",
+      "client_name": "Auralis",
+      "status": "Active",
+      "start_date": "2026-07-29",
+      "due_date": "2026-09-08",
+      "budgeted_hours": 340,
+      "lead_user_id": "u_10070"
+    },
+    {
+      "id": "p_5003",
+      "title": "Fernbrook Health — Forecast Stabilization",
+      "client_name": "Fernbrook Health",
+      "status": "Active",
+      "start_date": "2026-06-21",
+      "due_date": "2026-08-29",
+      "budgeted_hours": 480,
+      "lead_user_id": "u_10008"
+    },
+    {
+      "id": "p_5004",
+      "title": "Halden — Phase 2 Delivery",
+      "client_name": "Halden",
+      "status": "Active",
+      "start_date": "2026-08-08",
+      "due_date": "2026-11-02",
+      "budgeted_hours": 900,
+      "lead_user_id": "u_10070"
+    },
+    {
+      "id": "p_5005",
+      "title": "Corvane — CPQ Migration",
+      "client_name": "Corvane",
+      "status": "Active",
+      "start_date": "2026-08-12",
+      "due_date": "2026-10-11",
+      "budgeted_hours": 760,
+      "lead_user_id": null
+    },
+    {
+      "id": "p_5006",
+      "title": "Quillspace — AI Enablement Advisory",
+      "client_name": "Quillspace",
+      "status": "Active",
+      "start_date": "2026-07-21",
+      "due_date": "2026-08-24",
+      "budgeted_hours": 160,
+      "lead_user_id": "u_10008"
+    },
+    {
+      "id": "p_5007",
+      "title": "Tessellate — Multi-Track Integration",
+      "client_name": "Tessellate",
+      "status": "Active",
+      "start_date": "2026-08-15",
+      "due_date": "2026-11-13",
+      "budgeted_hours": 540,
+      "lead_user_id": "u_10015"
+    },
+    {
+      "id": "p_5008",
+      "title": "Ironvale — Outreach Architecture",
+      "client_name": "Ironvale",
+      "status": "Completed",
+      "start_date": "2026-04-22",
+      "due_date": "2026-08-06",
+      "budgeted_hours": 220,
+      "lead_user_id": "u_10070"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "a_9001",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "allocation_percentage": 80,
+      "start_date": "2026-07-06",
+      "end_date": "2026-09-27"
+    },
+    {
+      "id": "a_9002",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "allocation_percentage": 60,
+      "start_date": "2026-08-12",
+      "end_date": "2026-10-11"
+    },
+    {
+      "id": "a_9003",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "allocation_percentage": 100,
+      "start_date": "2026-08-08",
+      "end_date": "2026-11-02"
+    },
+    {
+      "id": "a_9004",
+      "project_id": "p_5006",
+      "user_id": "u_10012",
+      "allocation_percentage": 0.25,
+      "start_date": "2026-07-21",
+      "end_date": "2026-08-24"
+    },
+    {
+      "id": "a_9005",
+      "project_id": "p_5007",
+      "user_id": "u_10015",
+      "allocation_percentage": 50,
+      "start_date": "2026-08-15",
+      "end_date": "2026-11-13"
+    },
+    {
+      "id": "a_9006",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "allocation_percentage": 50,
+      "start_date": "2026-06-21",
+      "end_date": "2026-08-29"
+    },
+    {
+      "id": "a_9007",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "allocation_percentage": 70,
+      "start_date": "2026-07-29",
+      "end_date": "2026-09-08"
+    },
+    {
+      "id": "a_9008",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "allocation_percentage": 60,
+      "start_date": "2026-08-08",
+      "end_date": "2026-11-02"
+    },
+    {
+      "id": "a_9009",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "allocation_percentage": 90,
+      "start_date": "2026-07-06",
+      "end_date": "2026-09-27"
+    },
+    {
+      "id": "a_9010",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "allocation_percentage": 75,
+      "start_date": "2026-06-21",
+      "end_date": "2026-08-09"
+    },
+    {
+      "id": "a_9011",
+      "project_id": "p_5004",
+      "user_id": "u_10099",
+      "allocation_percentage": 50,
+      "start_date": "2026-08-08",
+      "end_date": "2026-11-02"
+    },
+    {
+      "id": "a_9012",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "allocation_percentage": 1.0,
+      "start_date": "2026-08-12",
+      "end_date": "2026-10-11"
+    },
+    {
+      "id": "a_9013",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "allocation_percentage": 50,
+      "start_date": "2026-07-29",
+      "end_date": "2026-09-08"
+    },
+    {
+      "id": "a_9014",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "allocation_percentage": 40,
+      "start_date": "2026-07-21",
+      "end_date": "2026-08-24"
+    },
+    {
+      "id": "a_9015",
+      "project_id": "p_5007",
+      "user_id": "u_10036",
+      "allocation_percentage": 85,
+      "start_date": "2026-08-15",
+      "end_date": "2026-11-13"
+    },
+    {
+      "id": "a_9016",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "allocation_percentage": 45,
+      "start_date": "2026-07-06",
+      "end_date": "2026-09-27"
+    },
+    {
+      "id": "a_9017",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "allocation_percentage": 45,
+      "start_date": "2026-06-21",
+      "end_date": "2026-08-29"
+    },
+    {
+      "id": "a_9018",
+      "project_id": "p_5099",
+      "user_id": "u_10005",
+      "allocation_percentage": 30,
+      "start_date": "2026-07-31",
+      "end_date": "2026-09-29"
+    }
+  ],
+  "time_entries": [
+    {
+      "id": "t_7000",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7001",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-18",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7002",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-15",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7003",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-12",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7004",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-09",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7005",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-06",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7006",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-03",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7007",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-02",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7008",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-30",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7009",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-27",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7010",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-25",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7011",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-23",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7012",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-22",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7013",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-20",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7014",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-18",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7015",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-15",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7016",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7017",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-12",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7018",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-11",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7019",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-09",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7020",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-06",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7021",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-03",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7022",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-02",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7023",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-07-01",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7024",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-30",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7025",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-29",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7026",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-26",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7027",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-25",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7028",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-22",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7029",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-20",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7030",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-17",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7031",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-15",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7032",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-12",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7033",
+      "project_id": "p_5001",
+      "user_id": "u_10024",
+      "date_performed": "2026-06-11",
+      "hours": 5,
+      "billable": true
+    },
+    {
+      "id": "t_7034",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-19",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7035",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-16",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7036",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7037",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-11",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7038",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-10",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7039",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-09",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7040",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-06",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7041",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-05",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7042",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-03",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7043",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-08-01",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7044",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-31",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7045",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-30",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7046",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-27",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7047",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-26",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7048",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-25",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7049",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-24",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7050",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-21",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7051",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-20",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7052",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-19",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7053",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-16",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7054",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-13",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7055",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-10",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7056",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-08",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7057",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-07",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7058",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-05",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7059",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-03",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7060",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-07-01",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7061",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-06-29",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7062",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-06-28",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7063",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-06-27",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7064",
+      "project_id": "p_5001",
+      "user_id": "u_10052",
+      "date_performed": "2026-06-24",
+      "hours": 5,
+      "billable": true
+    },
+    {
+      "id": "t_7065",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-19",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7066",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-18",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7067",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-16",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7068",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-13",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7069",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-12",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7070",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-11",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7071",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-08",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7072",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-07",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7073",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-06",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7074",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-05",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7075",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-04",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7076",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-03",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7077",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-31",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7078",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-30",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7079",
+      "project_id": "p_5001",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-29",
+      "hours": 3,
+      "billable": true
+    },
+    {
+      "id": "t_7080",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-19",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7081",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-17",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7082",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-16",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7083",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-13",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7084",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-11",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7085",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-10",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7086",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-09",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7087",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-06",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7088",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-05",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7089",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-08-02",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7090",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-30",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7091",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-27",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7092",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-25",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7093",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-24",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7094",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-21",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7095",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-18",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7096",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-15",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7097",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-14",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7098",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-11",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7099",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-10",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7100",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-07",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7101",
+      "project_id": "p_5002",
+      "user_id": "u_10031",
+      "date_performed": "2026-07-06",
+      "hours": 1,
+      "billable": true
+    },
+    {
+      "id": "t_7102",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7103",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-18",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7104",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-17",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7105",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-16",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7106",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-14",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7107",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-13",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7108",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-11",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7109",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-10",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7110",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-09",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7111",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-08",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7112",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-06",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7113",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-04",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7114",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-08-02",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7115",
+      "project_id": "p_5002",
+      "user_id": "u_10041",
+      "date_performed": "2026-07-31",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7116",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7117",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-18",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7118",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-17",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7119",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-16",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7120",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-15",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7121",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7122",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-13",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7123",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-10",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7124",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-09",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7125",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-08",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7126",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-06",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7127",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-05",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7128",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-04",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7129",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-01",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7130",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-29",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7131",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-26",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7132",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-25",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7133",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-22",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7134",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-21",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7135",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-18",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7136",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-17",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7137",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-15",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7138",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7139",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-13",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7140",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-10",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7141",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-07",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7142",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-05",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7143",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-04",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7144",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-03",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7145",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-02",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7146",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-07-01",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7147",
+      "project_id": "p_5003",
+      "user_id": "u_10015",
+      "date_performed": "2026-06-30",
+      "hours": 3,
+      "billable": true
+    },
+    {
+      "id": "t_7148",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7149",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-18",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7150",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-16",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7151",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-15",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7152",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-14",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7153",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-12",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7154",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-10",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7155",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-07",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7156",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-06",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7157",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-03",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7158",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-08-01",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7159",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-30",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7160",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-27",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7161",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-26",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7162",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-24",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7163",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-21",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7164",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-20",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7165",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-17",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7166",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7167",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-13",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7168",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-12",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7169",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-11",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7170",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-10",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7171",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-08",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7172",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-07",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7173",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-04",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7174",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-03",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7175",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-07-02",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7176",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-30",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7177",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-29",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7178",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-28",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7179",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-27",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7180",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-26",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7181",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-25",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7182",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-22",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7183",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7184",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-18",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7185",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-17",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7186",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-16",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7187",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-14",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7188",
+      "project_id": "p_5003",
+      "user_id": "u_10019",
+      "date_performed": "2026-06-11",
+      "hours": 3,
+      "billable": true
+    },
+    {
+      "id": "t_7189",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7190",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-17",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7191",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-16",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7192",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-13",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7193",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-10",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7194",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-07",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7195",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-05",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7196",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-03",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7197",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-08-01",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7198",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-29",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7199",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-28",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7200",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-27",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7201",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-26",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7202",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-25",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7203",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-23",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7204",
+      "project_id": "p_5003",
+      "user_id": "u_10028",
+      "date_performed": "2026-07-21",
+      "hours": 5,
+      "billable": true
+    },
+    {
+      "id": "t_7205",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7206",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-18",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7207",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-16",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7208",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-15",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7209",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-14",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7210",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-13",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7211",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-12",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7212",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-11",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7213",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-08",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7214",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-05",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7215",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-02",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7216",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-01",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7217",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-30",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7218",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-27",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7219",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-24",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7220",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-21",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7221",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-20",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7222",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7223",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-16",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7224",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-14",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7225",
+      "project_id": "p_5004",
+      "user_id": "u_10012",
+      "date_performed": "2026-07-13",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7226",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7227",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-17",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7228",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-15",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7229",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-12",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7230",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-10",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7231",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-09",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7232",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-08",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7233",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-07",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7234",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-06",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7235",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-04",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7236",
+      "project_id": "p_5004",
+      "user_id": "u_10077",
+      "date_performed": "2026-08-02",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7237",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7238",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-18",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7239",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-15",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7240",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-14",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7241",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-13",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7242",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-10",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7243",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-09",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7244",
+      "project_id": "p_5005",
+      "user_id": "u_10024",
+      "date_performed": "2026-08-06",
+      "hours": 5,
+      "billable": true
+    },
+    {
+      "id": "t_7245",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-19",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7246",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-18",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7247",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-17",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7248",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-16",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7249",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-15",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7250",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-12",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7251",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-11",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7252",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-08",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7253",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-06",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7254",
+      "project_id": "p_5005",
+      "user_id": "u_10005",
+      "date_performed": "2026-08-03",
+      "hours": 1,
+      "billable": true
+    },
+    {
+      "id": "t_7255",
+      "project_id": "p_5006",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-19",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7256",
+      "project_id": "p_5006",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-17",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7257",
+      "project_id": "p_5006",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-14",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7258",
+      "project_id": "p_5006",
+      "user_id": "u_10012",
+      "date_performed": "2026-08-13",
+      "hours": 3,
+      "billable": true
+    },
+    {
+      "id": "t_7259",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-19",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7260",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-18",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7261",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-17",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7262",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-14",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7263",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-11",
+      "hours": 6,
+      "billable": true
+    },
+    {
+      "id": "t_7264",
+      "project_id": "p_5006",
+      "user_id": "u_10063",
+      "date_performed": "2026-08-09",
+      "hours": 2,
+      "billable": true
+    },
+    {
+      "id": "t_7265",
+      "project_id": "p_5007",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-19",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7266",
+      "project_id": "p_5007",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-18",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7267",
+      "project_id": "p_5007",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-17",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7268",
+      "project_id": "p_5007",
+      "user_id": "u_10015",
+      "date_performed": "2026-08-15",
+      "hours": 3,
+      "billable": true
+    },
+    {
+      "id": "t_7269",
+      "project_id": "p_5007",
+      "user_id": "u_10036",
+      "date_performed": "2026-08-19",
+      "hours": 7,
+      "billable": true
+    },
+    {
+      "id": "t_7270",
+      "project_id": "p_5007",
+      "user_id": "u_10036",
+      "date_performed": "2026-08-16",
+      "hours": 8,
+      "billable": true
+    },
+    {
+      "id": "t_7271",
+      "project_id": "p_5007",
+      "user_id": "u_10036",
+      "date_performed": "2026-08-13",
+      "hours": 4,
+      "billable": true
+    },
+    {
+      "id": "t_7272",
+      "project_id": "p_5007",
+      "user_id": "u_10036",
+      "date_performed": "2026-08-12",
+      "hours": 7,
+      "billable": true
+    }
+  ],
+  "time_off": [
+    {
+      "id": "to_301",
+      "user_id": "u_10052",
+      "start_date": "2026-08-23",
+      "end_date": "2026-09-06",
+      "type": "Vacation",
+      "status": "Approved"
+    },
+    {
+      "id": "to_302",
+      "user_id": "u_10036",
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-26",
+      "type": "Vacation",
+      "status": "Approved"
+    },
+    {
+      "id": "to_303",
+      "user_id": "u_10005",
+      "start_date": "2026-08-17",
+      "end_date": "2026-08-19",
+      "type": "Sick",
+      "status": "Approved"
+    },
+    {
+      "id": "to_304",
+      "user_id": "u_10024",
+      "start_date": "2026-09-01",
+      "end_date": "2026-09-05",
+      "type": "Vacation",
+      "status": "Pending"
+    }
+  ]
+}
